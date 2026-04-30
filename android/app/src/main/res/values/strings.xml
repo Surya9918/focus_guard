@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusGuard</string>
+    <string name="accessibility_description">FocusGuard uses this service to detect when distracting apps are opened and block them to help you stay focused.</string>
+</resources>
